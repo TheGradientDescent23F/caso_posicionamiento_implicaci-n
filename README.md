@@ -1,2 +1,2 @@
-# caso_posicionamiento_implicaci-n
+# caso_posicionamiento_implicacion
 Caso identificación de patrones lingüísticos de posicionamiento e implicación
